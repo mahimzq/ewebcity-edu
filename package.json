@@ -38,7 +38,7 @@
     "lucide-react": "^0.546.0",
     "motion": "^12.23.24",
     "multer": "^2.5.0",
-    "nodemailer": "^7.0.13",
+    "nodemailer": "^11.2.0",
     "pg": "^8.23.1",
     "qrcode.react": "^4.2.0",
     "react": "^19.0.1",
