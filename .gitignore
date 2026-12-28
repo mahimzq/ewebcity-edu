@@ -59,7 +59,7 @@ scripts/scholarship_preview.*
 scripts/font_preview.*
 
 # Embedded development database
-data/
+/data/
 
 # Local exports, historical working files and generated assets
 ewebcity-edu_media/

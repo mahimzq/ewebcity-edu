@@ -1,7 +1,7 @@
-# Gitleaks configuration for Biddalok (বিদ্যালোক)
+# Gitleaks configuration for eWebCity Edu
 # Extends the full official default ruleset without disabling any detectors.
 
-title = "Biddalok Secret Detection Configuration"
+title = "eWebCity Edu Secret Detection Configuration"
 
 [extend]
 useDefault = true
@@ -25,5 +25,5 @@ paths = [
 ]
 regexTarget = "line"
 regexes = [
-  '''^\s*const\s+EXAM_RESULT_TOMBSTONE_LS_KEY\s*=\s*'biddalok_exam_result_tombstones_v1';\s*$'''
+  '''^\s*const\s+EXAM_RESULT_TOMBSTONE_LS_KEY\s*=\s*'ewebcity-edu_exam_result_tombstones_v1';\s*$'''
 ]

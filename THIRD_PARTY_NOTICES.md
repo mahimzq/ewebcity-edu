@@ -41,6 +41,7 @@ Full verbatim font license texts and attributions are bundled in [public/fonts/L
 | `motion` | `MIT` |
 | `multer` | `MIT` |
 | `pg` | `MIT` |
+| `nodemailer` | `MIT-0` |
 | `qrcode.react` | `ISC` |
 | `react`, `react-dom`, `react-hot-toast`, `react-qr-code`, `react-router-dom` | `MIT` |
 | `tesseract.js` | `Apache-2.0` |

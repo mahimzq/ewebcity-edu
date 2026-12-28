@@ -6,6 +6,8 @@ node_modules
 deployment/.env
 Media
 data
+!src/data
+!src/data/**
 dist
 build
 electron

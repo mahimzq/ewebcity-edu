@@ -57,3 +57,20 @@ The obsolete synchronous obfuscation exporter is disabled. Use the existing
 authenticated `exportFullBackupAsync` workflow with an operator passphrase.
 Historical desktop update preflight now refuses to proceed without a verified
 backup. This is not a supported desktop-distribution path in the SaaS edition.
+
+## Clean-checkout and dependency follow-up
+
+The first GitHub run exposed an inherited unanchored `data/` ignore pattern
+that omitted required `src/data/` reference modules. It is now anchored to
+`/data/`; source curriculum/configuration modules are tracked and runtime data
+remains excluded. A clean exported checkout is checked separately from the
+working directory. Sample student and staff datasets are empty.
+
+GitHub's fresh-install dependency audit identified Nodemailer 7.0.13. The
+reviewed Nodemailer 11.2.0 update was merged from Dependabot PR #6 after its
+dependency audit passed. Local supplied dependencies predate that update; the
+Node.js 22 GitHub run is the authoritative fresh-install validation.
+
+The secret scanner's remaining finding was a non-secret browser tombstone
+storage identifier. The existing narrowly scoped allowlist was corrected to
+match that exact identifier and file; all default detectors remain enabled.
