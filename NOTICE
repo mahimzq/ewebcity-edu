@@ -1,0 +1,14 @@
+eWebCity Edu
+Copyright 2026 Mahim / eWebCity
+
+First-party application code is licensed under the Apache License, Version 2.0.
+Author and maintainer: Mahim / eWebCity
+Repository: https://github.com/mahimzq/ewebcity-edu
+
+First-party author and brand metadata were corrected on 28 December 2026 at
+the project owner's request. The current edition targets multi-tenant school
+management workflows for Cameroon, Nigeria, Ghana and Kenya.
+
+Third-party software libraries and bundled fonts retain their respective
+copyrights and licences. See THIRD_PARTY_NOTICES.md, public/fonts/LICENSES/,
+and the licence files distributed with installed dependencies.
