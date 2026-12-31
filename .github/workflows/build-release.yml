@@ -23,7 +23,7 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npm run smoke:prod
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ewebcity-edu-verified-web-server
           path: dist/
